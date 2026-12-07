@@ -2,6 +2,10 @@
 
 # Laravel Rust WordPress
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-wordpress?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-wordpress/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-wordpress/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-wordpress/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-wordpress?style=flat-square)](LICENSE.md)
+
 [WordPress](https://wordpress.org/) REST API v2 client for [Laravel for Rust](https://laravel.com/rust): posts, pages, media uploads, categories, tags, comments and users, authenticated with an application password.
 
 Rust port of [jeffersongoncalves/laravel-wordpress](https://github.com/jeffersongoncalves/laravel-wordpress). The PHP package's `listX/getX/createX/updateX/deleteX` methods become one `Resource` per collection; calls return the decoded JSON and failures are `Err` with WordPress's status, `code` and `message`.

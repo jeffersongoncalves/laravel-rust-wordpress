@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-wordpress"
+name = "jeffersongoncalves-laravel-rust-wordpress"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "WordPress REST API v2 client for Laravel for Rust: posts, pages, 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-wordpress"
 keywords = ["laravel", "wordpress", "cms", "rest-api", "api-client"]
+
+[lib]
+name = "laravel_rust_wordpress"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

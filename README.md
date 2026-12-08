@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-wordpress](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-wordpress = { git = "https://github.com/jeffersongoncalves/laravel-rust-wordpress" }
+laravel-rust-wordpress = "0.1"
 ```
 
 ```rust
